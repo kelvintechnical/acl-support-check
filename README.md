@@ -1,11 +1,11 @@
 # Lab: Check ACL Support — `mount`, `findmnt`, and the `acl` / `noacl` story
 
-**Series:** linux-ops-mastery — RHCSA Permissions, Special Bits & ACLs
-**Subjects covered:** POSIX ACL prerequisites, how the kernel and VFS expose ACL capability, reading mount options with `mount` and `findmnt`, `acl` vs `noacl` on ext4 and XFS, loopback ext4 for a clean teaching mount, correlating `tune2fs` default mount options with runtime behavior
-**Career arcs covered:** RHCSA (EX200 storage and permissions tasks assume ACL-capable filesystems), RHCE (Ansible `acl` module fails fast when the FS cannot store ACLs), SRE (NFS and shared-storage incidents often trace to `noacl` or stale mount options), DevOps (CI runners on custom images sometimes ship fstab lines that omit `acl` on ext4), AI/MLOps (dataset volumes on ext4 loop devices for training sandboxes need the same checks as production)
-**Prerequisite:** Comfort with `mount`, `umount`, `df`, and basic `fstab` concepts (RHCSA storage fundamentals)
-**Time Estimate:** 30 to 45 minutes
-**Difficulty arc:** Task 1 baseline inspection · 2–3 interpret root filesystem mount options · 4–5 build a tiny ext4 loop mount with explicit `acl` · 6 capstone checklist plus cleanup
+- **Series:** linux-ops-mastery — RHCSA Permissions, Special Bits & ACLs
+- **Subjects covered:** POSIX ACL prerequisites, how the kernel and VFS expose ACL capability, reading mount options with `mount` and `findmnt`, `acl` vs `noacl` on ext4 and XFS, loopback ext4 for a clean teaching mount, correlating `tune2fs` default mount options with runtime behavior
+- **Career arcs covered:** RHCSA (EX200 storage and permissions tasks assume ACL-capable filesystems), RHCE (Ansible `acl` module fails fast when the FS cannot store ACLs), SRE (NFS and shared-storage incidents often trace to `noacl` or stale mount options), DevOps (CI runners on custom images sometimes ship fstab lines that omit `acl` on ext4), AI/MLOps (dataset volumes on ext4 loop devices for training sandboxes need the same checks as production)
+- **Prerequisite:** Comfort with `mount`, `umount`, `df`, and basic `fstab` concepts (RHCSA storage fundamentals)
+- **Time Estimate:** 30 to 45 minutes
+- **Difficulty arc:** Task 1 baseline inspection · 2–3 interpret root filesystem mount options · 4–5 build a tiny ext4 loop mount with explicit `acl` · 6 capstone checklist plus cleanup
 
 ---
 
